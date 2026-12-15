@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1560,
+							"texid": 0
+						}, 
+						{
+							"polys": 138,
+							"texid": 1
+						}
+					],
 					"name": "Zadverjeva",
 					"polys": 1698,
 					"verts": 1402

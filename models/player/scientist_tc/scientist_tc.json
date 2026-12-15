@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 432,
+							"texid": 0
+						}, 
+						{
+							"polys": 352,
+							"texid": 1
+						}
+					],
 					"name": "lowcount/scientist/DM_ScienceBiped1_Low",
 					"polys": 784,
 					"verts": 420

@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 0
+						}, 
+						{
+							"polys": 34,
+							"texid": 1
+						}, 
+						{
+							"polys": 66,
+							"texid": 2
+						}, 
+						{
+							"polys": 409,
+							"texid": 3
+						}, 
+						{
+							"polys": 116,
+							"texid": 4
+						}
+					],
 					"name": "../dmatch/Hgrunt/shotguntrooper",
 					"polys": 645,
 					"verts": 353

@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 516,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 54,
+							"texid": 2
+						}, 
+						{
+							"polys": 472,
+							"texid": 3
+						}
+					],
 					"name": "soldier_player_comm",
 					"polys": 1098,
 					"verts": 630
@@ -35,6 +53,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 245,
+							"texid": 4
+						}, 
+						{
+							"polys": 290,
+							"texid": 5
+						}, 
+						{
+							"polys": 342,
+							"texid": 6
+						}, 
+						{
+							"polys": 122,
+							"texid": 7
+						}, 
+						{
+							"polys": 161,
+							"texid": 8
+						}
+					],
 					"name": "soldier_player_body",
 					"polys": 1160,
 					"verts": 611

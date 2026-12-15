@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 884,
+							"texid": 0
+						}, 
+						{
+							"polys": 1536,
+							"texid": 1
+						}, 
+						{
+							"polys": 312,
+							"texid": 2
+						}, 
+						{
+							"polys": 68,
+							"texid": 3
+						}
+					],
 					"name": "bonclay",
 					"polys": 2800,
 					"verts": 1526
@@ -35,6 +53,52 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 560,
+							"texid": 4
+						}, 
+						{
+							"polys": 645,
+							"texid": 5
+						}, 
+						{
+							"polys": 42,
+							"texid": 6
+						}, 
+						{
+							"polys": 42,
+							"texid": 7
+						}, 
+						{
+							"polys": 168,
+							"texid": 8
+						}, 
+						{
+							"polys": 140,
+							"texid": 9
+						}, 
+						{
+							"polys": 950,
+							"texid": 10
+						}, 
+						{
+							"polys": 80,
+							"texid": 11
+						}, 
+						{
+							"polys": 286,
+							"texid": 12
+						}, 
+						{
+							"polys": 64,
+							"texid": 13
+						}, 
+						{
+							"polys": 184,
+							"texid": 14
+						}
+					],
 					"name": "upperbody_clay",
 					"polys": 3161,
 					"verts": 1591
@@ -45,6 +109,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 15
+						}, 
+						{
+							"polys": 260,
+							"texid": 16
+						}, 
+						{
+							"polys": 208,
+							"texid": 17
+						}, 
+						{
+							"polys": 320,
+							"texid": 18
+						}, 
+						{
+							"polys": 78,
+							"texid": 19
+						}, 
+						{
+							"polys": 1138,
+							"texid": 20
+						}
+					],
 					"name": "lowbody_clay",
 					"polys": 2334,
 					"verts": 1381
@@ -55,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 21
+						}
+					],
 					"name": "teammark",
 					"polys": 44,
 					"verts": 28

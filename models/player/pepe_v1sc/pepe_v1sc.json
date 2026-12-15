@@ -15,6 +15,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 0
+						}, 
+						{
+							"polys": 104,
+							"texid": 1
+						}, 
+						{
+							"polys": 171,
+							"texid": 2
+						}, 
+						{
+							"polys": 58,
+							"texid": 3
+						}, 
+						{
+							"polys": 374,
+							"texid": 4
+						}, 
+						{
+							"polys": 1808,
+							"texid": 5
+						}
+					],
 					"name": "pepe_ref",
 					"polys": 2567,
 					"verts": 1300

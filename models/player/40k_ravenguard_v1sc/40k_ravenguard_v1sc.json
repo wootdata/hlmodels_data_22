@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 0
+						}, 
+						{
+							"polys": 3150,
+							"texid": 1
+						}, 
+						{
+							"polys": 38,
+							"texid": 2
+						}
+					],
 					"name": "Co_Head",
 					"polys": 3328,
 					"verts": 1724
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2120,
+							"texid": 0
+						}
+					],
 					"name": "Hand_L",
 					"polys": 2120,
 					"verts": 1064
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2120,
+							"texid": 0
+						}
+					],
 					"name": "Hand_R",
 					"polys": 2120,
 					"verts": 1064
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2092,
+							"texid": 0
+						}
+					],
 					"name": "Arm",
 					"polys": 2092,
 					"verts": 1050
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2716,
+							"texid": 0
+						}
+					],
 					"name": "Pad",
 					"polys": 2716,
 					"verts": 1370
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3446,
+							"texid": 0
+						}
+					],
 					"name": "Chest",
 					"polys": 3446,
 					"verts": 1725
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3650,
+							"texid": 0
+						}
+					],
 					"name": "Backpack",
 					"polys": 3650,
 					"verts": 1865
@@ -95,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 626,
+							"texid": 0
+						}
+					],
 					"name": "Spine",
 					"polys": 626,
 					"verts": 341
@@ -105,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2578,
+							"texid": 0
+						}
+					],
 					"name": "Leg1",
 					"polys": 2578,
 					"verts": 1322
@@ -115,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1996,
+							"texid": 0
+						}
+					],
 					"name": "Leg2",
 					"polys": 1996,
 					"verts": 1002
@@ -125,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 804,
+							"texid": 0
+						}
+					],
 					"name": "Op",
 					"polys": 804,
 					"verts": 420

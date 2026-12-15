@@ -15,6 +15,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 348,
+							"texid": 0
+						}, 
+						{
+							"polys": 16,
+							"texid": 1
+						}
+					],
 					"name": "bot_light_head",
 					"polys": 364,
 					"verts": 188
@@ -25,6 +35,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 786,
+							"texid": 2
+						}
+					],
 					"name": "bot_light_body",
 					"polys": 786,
 					"verts": 401
@@ -35,6 +51,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 348,
+							"texid": 3
+						}
+					],
 					"name": "bot_light_leg",
 					"polys": 348,
 					"verts": 185

@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1079,
+							"texid": 0
+						}
+					],
 					"name": "seal",
 					"polys": 1079,
 					"verts": 605
@@ -30,6 +36,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 343,
+							"texid": 1
+						}, 
+						{
+							"polys": 12,
+							"texid": 2
+						}
+					],
 					"name": "seal-head2",
 					"polys": 355,
 					"verts": 189

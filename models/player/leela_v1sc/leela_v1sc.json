@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1932,
+							"texid": 0
+						}, 
+						{
+							"polys": 750,
+							"texid": 1
+						}
+					],
 					"name": "leela",
 					"polys": 2682,
 					"verts": 1343

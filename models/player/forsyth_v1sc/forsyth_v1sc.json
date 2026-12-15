@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 873,
+							"texid": 0
+						}
+					],
 					"name": "forsythHair_mod",
 					"polys": 873,
 					"verts": 490
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 1
+						}, 
+						{
+							"polys": 108,
+							"texid": 2
+						}
+					],
 					"name": "forsythArms_mod",
 					"polys": 190,
 					"verts": 104
@@ -45,6 +61,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1162,
+							"texid": 3
+						}, 
+						{
+							"polys": 188,
+							"texid": 4
+						}, 
+						{
+							"polys": 80,
+							"texid": 5
+						}, 
+						{
+							"polys": 207,
+							"texid": 2
+						}, 
+						{
+							"polys": 120,
+							"texid": 6
+						}
+					],
 					"name": "forsythBody_mod",
 					"polys": 1757,
 					"verts": 919

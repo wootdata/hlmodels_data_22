@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1624,
+							"texid": 0
+						}
+					],
 					"name": "NakhtiAnubis_down",
 					"polys": 1624,
 					"verts": 873
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1280,
+							"texid": 0
+						}, 
+						{
+							"polys": 152,
+							"texid": 1
+						}
+					],
 					"name": "NakhtiAnubis_up",
 					"polys": 1432,
 					"verts": 769

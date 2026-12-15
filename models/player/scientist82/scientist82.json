@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 1152,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 166,
+							"texid": 3
+						}, 
+						{
+							"polys": 582,
+							"texid": 4
+						}
+					],
 					"name": "scientist_body_male_ref",
 					"polys": 2356,
 					"verts": 1144
@@ -30,6 +52,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 729,
+							"texid": 5
+						}, 
+						{
+							"polys": 72,
+							"texid": 6
+						}, 
+						{
+							"polys": 32,
+							"texid": 7
+						}, 
+						{
+							"polys": 20,
+							"texid": 8
+						}, 
+						{
+							"polys": 150,
+							"texid": 9
+						}
+					],
 					"name": "scientist_head_lukas_ref",
 					"polys": 1003,
 					"verts": 558

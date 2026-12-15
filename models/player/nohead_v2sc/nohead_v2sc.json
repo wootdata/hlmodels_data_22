@@ -20,6 +20,80 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 19,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}, 
+						{
+							"polys": 18,
+							"texid": 2
+						}, 
+						{
+							"polys": 27,
+							"texid": 3
+						}, 
+						{
+							"polys": 50,
+							"texid": 4
+						}, 
+						{
+							"polys": 82,
+							"texid": 5
+						}, 
+						{
+							"polys": 22,
+							"texid": 6
+						}, 
+						{
+							"polys": 80,
+							"texid": 7
+						}, 
+						{
+							"polys": 33,
+							"texid": 8
+						}, 
+						{
+							"polys": 19,
+							"texid": 9
+						}, 
+						{
+							"polys": 32,
+							"texid": 10
+						}, 
+						{
+							"polys": 40,
+							"texid": 11
+						}, 
+						{
+							"polys": 25,
+							"texid": 12
+						}, 
+						{
+							"polys": 22,
+							"texid": 13
+						}, 
+						{
+							"polys": 25,
+							"texid": 14
+						}, 
+						{
+							"polys": 54,
+							"texid": 15
+						}, 
+						{
+							"polys": 6,
+							"texid": 16
+						}, 
+						{
+							"polys": 25,
+							"texid": 17
+						}
+					],
 					"name": "noheadfinal",
 					"polys": 581,
 					"verts": 301

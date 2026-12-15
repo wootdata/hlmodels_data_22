@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1957,
+							"texid": 0
+						}, 
+						{
+							"polys": 234,
+							"texid": 1
+						}
+					],
 					"name": "lol",
 					"polys": 2191,
 					"verts": 1120

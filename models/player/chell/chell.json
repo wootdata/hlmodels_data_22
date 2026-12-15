@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1719,
+							"texid": 0
+						}
+					],
 					"name": "cuerpo1",
 					"polys": 1719,
 					"verts": 953
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1752,
+							"texid": 0
+						}
+					],
 					"name": "cuerpo2",
 					"polys": 1752,
 					"verts": 980
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3232,
+							"texid": 0
+						}
+					],
 					"name": "cuerpo3",
 					"polys": 3232,
 					"verts": 1740
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3803,
+							"texid": 0
+						}
+					],
 					"name": "cuerpo4",
 					"polys": 3803,
 					"verts": 2012
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3358,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 3358,
 					"verts": 1715
@@ -70,6 +100,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 32,
+							"texid": 2
+						}, 
+						{
+							"polys": 522,
+							"texid": 3
+						}
+					],
 					"name": "Ojos",
 					"polys": 554,
 					"verts": 637
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 486,
+							"texid": 4
+						}
+					],
 					"name": "a",
 					"polys": 486,
 					"verts": 255

@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 486,
+							"texid": 0
+						}, 
+						{
+							"polys": 144,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/obi/obi",
 					"polys": 630,
 					"verts": 336

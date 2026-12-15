@@ -20,31 +20,42 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 494,
+							"texid": 0
+						}
+					],
 					"name": "body",
 					"polys": 494,
 					"verts": 247
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -55,41 +66,79 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 144,
+							"texid": 1
+						}
+					],
 					"name": "brit-inf_helmet",
 					"polys": 144,
 					"verts": 62
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 200,
+							"texid": 2
+						}
+					],
 					"name": "brit-inf_sniperhelmet",
 					"polys": 200,
 					"verts": 115
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 50,
+							"texid": 3
+						}
+					],
 					"name": "brit-inf_hair0",
 					"polys": 50,
 					"verts": 33
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 50,
+							"texid": 4
+						}
+					],
 					"name": "brit-inf_hair1",
 					"polys": 50,
 					"verts": 33
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 50,
+							"texid": 5
+						}
+					],
 					"name": "brit-inf_hair2",
 					"polys": 50,
 					"verts": 33
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 50,
+							"texid": 6
+						}
+					],
 					"name": "brit-inf_hair3",
 					"polys": 50,
 					"verts": 33
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -100,36 +149,63 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 321,
+							"texid": 3
+						}
+					],
 					"name": "brit-inf_head0",
 					"polys": 321,
 					"verts": 184
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 321,
+							"texid": 4
+						}
+					],
 					"name": "brit-inf_head1",
 					"polys": 321,
 					"verts": 184
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 321,
+							"texid": 5
+						}
+					],
 					"name": "brit-inf_head2",
 					"polys": 321,
 					"verts": 184
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 321,
+							"texid": 6
+						}
+					],
 					"name": "brit-inf_head3",
 					"polys": 321,
 					"verts": 184
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -140,36 +216,71 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 148,
+							"texid": 0
+						}, 
+						{
+							"polys": 128,
+							"texid": 7
+						}
+					],
 					"name": "enfieldgear",
 					"polys": 276,
 					"verts": 161
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 220,
+							"texid": 0
+						}
+					],
 					"name": "stengear",
 					"polys": 220,
 					"verts": 128
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 148,
+							"texid": 0
+						}, 
+						{
+							"polys": 128,
+							"texid": 7
+						}
+					],
 					"name": "brengear",
 					"polys": 276,
 					"verts": 157
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 52,
+							"texid": 0
+						}
+					],
 					"name": "snipergear",
 					"polys": 52,
 					"verts": 30
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

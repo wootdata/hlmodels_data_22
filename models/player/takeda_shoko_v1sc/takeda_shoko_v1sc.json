@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 688,
+							"texid": 0
+						}
+					],
 					"name": "Dizzy_Alt",
 					"polys": 688,
 					"verts": 401

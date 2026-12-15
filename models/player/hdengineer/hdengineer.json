@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 134,
+							"texid": 0
+						}, 
+						{
+							"polys": 817,
+							"texid": 1
+						}
+					],
 					"name": "neweng",
 					"polys": 951,
 					"verts": 482

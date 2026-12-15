@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 27,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}, 
+						{
+							"polys": 568,
+							"texid": 2
+						}
+					],
 					"name": "helmet_high",
 					"polys": 605,
 					"verts": 79
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3048,
+							"texid": 3
+						}
+					],
 					"name": "siren1",
 					"polys": 3048,
 					"verts": 1575
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 515,
+							"texid": 4
+						}
+					],
 					"name": "siren_hair",
 					"polys": 515,
 					"verts": 427

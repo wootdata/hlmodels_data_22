@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1679,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}
+					],
 					"name": "0Pig",
 					"polys": 1691,
 					"verts": 916
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 686,
+							"texid": 2
+						}
+					],
 					"name": "0Pig2",
 					"polys": 686,
 					"verts": 291

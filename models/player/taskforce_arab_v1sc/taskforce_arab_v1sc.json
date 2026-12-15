@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1226,
+							"texid": 0
+						}
+					],
 					"name": "reference_schakal",
 					"polys": 1226,
 					"verts": 621

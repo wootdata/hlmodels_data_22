@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 128,
+							"texid": 0
+						}, 
+						{
+							"polys": 110,
+							"texid": 1
+						}, 
+						{
+							"polys": 524,
+							"texid": 2
+						}
+					],
 					"name": "175girllegs",
 					"polys": 762,
 					"verts": 400
@@ -35,6 +49,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 209,
+							"texid": 2
+						}, 
+						{
+							"polys": 104,
+							"texid": 3
+						}, 
+						{
+							"polys": 28,
+							"texid": 4
+						}, 
+						{
+							"polys": 1204,
+							"texid": 5
+						}, 
+						{
+							"polys": 1344,
+							"texid": 6
+						}
+					],
 					"name": "175girlhead",
 					"polys": 2889,
 					"verts": 1950
@@ -45,6 +81,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 760,
+							"texid": 0
+						}, 
+						{
+							"polys": 196,
+							"texid": 1
+						}
+					],
 					"name": "175girlbody",
 					"polys": 956,
 					"verts": 555
@@ -55,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2996,
+							"texid": 1
+						}
+					],
 					"name": "175girlarms",
 					"polys": 2996,
 					"verts": 1510

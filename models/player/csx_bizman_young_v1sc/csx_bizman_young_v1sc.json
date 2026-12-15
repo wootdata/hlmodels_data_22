@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 806,
+							"texid": 0
+						}, 
+						{
+							"polys": 300,
+							"texid": 1
+						}
+					],
 					"name": "csx_businessman_young",
 					"polys": 1106,
 					"verts": 565

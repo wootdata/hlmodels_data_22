@@ -25,6 +25,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 0
+						}, 
+						{
+							"polys": 277,
+							"texid": 1
+						}, 
+						{
+							"polys": 120,
+							"texid": 2
+						}, 
+						{
+							"polys": 193,
+							"texid": 3
+						}, 
+						{
+							"polys": 737,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 26,
+							"texid": 6
+						}, 
+						{
+							"polys": 90,
+							"texid": 7
+						}, 
+						{
+							"polys": 146,
+							"texid": 8
+						}, 
+						{
+							"polys": 48,
+							"texid": 9
+						}, 
+						{
+							"polys": 68,
+							"texid": 10
+						}, 
+						{
+							"polys": 28,
+							"texid": 11
+						}
+					],
 					"name": "abc",
 					"polys": 2223,
 					"verts": 1254
@@ -35,6 +85,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 4
+						}, 
+						{
+							"polys": 286,
+							"texid": 12
+						}
+					],
 					"name": "brazo",
 					"polys": 462,
 					"verts": 240

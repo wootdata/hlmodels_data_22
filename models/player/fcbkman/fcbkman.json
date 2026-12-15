@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 1113,
+							"texid": 1
+						}, 
+						{
+							"polys": 965,
+							"texid": 2
+						}
+					],
 					"name": "fb_man_body",
 					"polys": 2198,
 					"verts": 1067
@@ -30,6 +44,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 885,
+							"texid": 2
+						}, 
+						{
+							"polys": 1156,
+							"texid": 3
+						}, 
+						{
+							"polys": 192,
+							"texid": 4
+						}
+					],
 					"name": "fb_man_foto",
 					"polys": 2233,
 					"verts": 1070

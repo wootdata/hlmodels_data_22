@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 796,
+							"texid": 0
+						}, 
+						{
+							"polys": 148,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/hgrunt/grunt(reference)",
 					"polys": 944,
 					"verts": 454

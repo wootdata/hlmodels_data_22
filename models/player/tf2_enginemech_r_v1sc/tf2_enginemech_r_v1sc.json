@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3222,
+							"texid": 0
+						}
+					],
 					"name": "engineer_head",
 					"polys": 3222,
 					"verts": 1647
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2245,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 0
+						}
+					],
 					"name": "engineer_chest",
 					"polys": 2301,
 					"verts": 1181
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 17,
+							"texid": 1
+						}, 
+						{
+							"polys": 1687,
+							"texid": 2
+						}
+					],
 					"name": "mech_hand1",
 					"polys": 1704,
 					"verts": 997
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1783,
+							"texid": 2
+						}
+					],
 					"name": "mech_hand2",
 					"polys": 1783,
 					"verts": 1097
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1214,
+							"texid": 1
+						}
+					],
 					"name": "engineer_leg",
 					"polys": 1214,
 					"verts": 644
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 330,
+							"texid": 1
+						}
+					],
 					"name": "helmet",
 					"polys": 330,
 					"verts": 167

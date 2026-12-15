@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 340,
+							"texid": 0
+						}
+					],
 					"name": "halo",
 					"polys": 340,
 					"verts": 172
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 568,
+							"texid": 1
+						}, 
+						{
+							"polys": 568,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}
+					],
 					"name": "mask",
 					"polys": 1160,
 					"verts": 590
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1590,
+							"texid": 4
+						}
+					],
 					"name": "hair",
 					"polys": 1590,
 					"verts": 865
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1590,
+							"texid": 2
+						}
+					],
 					"name": "hair_line",
 					"polys": 1590,
 					"verts": 865
@@ -65,6 +97,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 722,
+							"texid": 5
+						}, 
+						{
+							"polys": 2248,
+							"texid": 1
+						}, 
+						{
+							"polys": 96,
+							"texid": 6
+						}, 
+						{
+							"polys": 32,
+							"texid": 7
+						}
+					],
 					"name": "Body",
 					"polys": 3098,
 					"verts": 1648
@@ -75,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2684,
+							"texid": 2
+						}
+					],
 					"name": "Body_Line",
 					"polys": 2684,
 					"verts": 1372
@@ -85,6 +141,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 254,
+							"texid": 4
+						}, 
+						{
+							"polys": 273,
+							"texid": 1
+						}, 
+						{
+							"polys": 527,
+							"texid": 2
+						}
+					],
 					"name": "fox",
 					"polys": 1054,
 					"verts": 588
@@ -95,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1195,
+							"texid": 1
+						}
+					],
 					"name": "op",
 					"polys": 1195,
 					"verts": 886
@@ -105,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1195,
+							"texid": 2
+						}
+					],
 					"name": "op_line",
 					"polys": 1195,
 					"verts": 886
@@ -115,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2046,
+							"texid": 1
+						}
+					],
 					"name": "op2",
 					"polys": 2046,
 					"verts": 1270
@@ -125,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2046,
+							"texid": 2
+						}
+					],
 					"name": "op2_line",
 					"polys": 2046,
 					"verts": 1270
@@ -135,6 +229,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 754,
+							"texid": 1
+						}, 
+						{
+							"polys": 754,
+							"texid": 2
+						}
+					],
 					"name": "op3",
 					"polys": 1508,
 					"verts": 780

@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 340,
+							"texid": 0
+						}, 
+						{
+							"polys": 246,
+							"texid": 1
+						}, 
+						{
+							"polys": 340,
+							"texid": 2
+						}
+					],
 					"name": "survivor_v1",
 					"polys": 926,
 					"verts": 484

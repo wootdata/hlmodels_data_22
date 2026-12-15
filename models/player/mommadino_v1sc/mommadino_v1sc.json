@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2534,
+							"texid": 0
+						}
+					],
 					"name": "MommaHead",
 					"polys": 2534,
 					"verts": 1427
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 216,
+							"texid": 0
+						}
+					],
 					"name": "MommaTail",
 					"polys": 216,
 					"verts": 116
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1006,
+							"texid": 0
+						}
+					],
 					"name": "MommaBody",
 					"polys": 1006,
 					"verts": 526
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 934,
+							"texid": 0
+						}
+					],
 					"name": "MommaLegs",
 					"polys": 934,
 					"verts": 480

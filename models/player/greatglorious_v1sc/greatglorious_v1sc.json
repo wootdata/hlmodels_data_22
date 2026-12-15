@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 499,
+							"texid": 0
+						}, 
+						{
+							"polys": 406,
+							"texid": 1
+						}, 
+						{
+							"polys": 448,
+							"texid": 2
+						}
+					],
 					"name": "scientist_torso_male_wht_ref2",
 					"polys": 1353,
 					"verts": 688
@@ -35,6 +49,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 141,
+							"texid": 2
+						}, 
+						{
+							"polys": 240,
+							"texid": 3
+						}, 
+						{
+							"polys": 12,
+							"texid": 4
+						}
+					],
 					"name": "scientist_head_Slick_ref2",
 					"polys": 393,
 					"verts": 215
@@ -45,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 78,
+							"texid": 5
+						}, 
+						{
+							"polys": 404,
+							"texid": 1
+						}, 
+						{
+							"polys": 488,
+							"texid": 0
+						}
+					],
 					"name": "scientist_legs_male_ref2",
 					"polys": 970,
 					"verts": 494

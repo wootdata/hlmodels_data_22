@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 530,
+							"texid": 0
+						}, 
+						{
+							"polys": 940,
+							"texid": 1
+						}, 
+						{
+							"polys": 543,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}
+					],
 					"name": "mikasa_aaa",
 					"polys": 2025,
 					"verts": 1478
@@ -35,6 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 250,
+							"texid": 4
+						}, 
+						{
+							"polys": 398,
+							"texid": 5
+						}, 
+						{
+							"polys": 1232,
+							"texid": 6
+						}, 
+						{
+							"polys": 995,
+							"texid": 7
+						}
+					],
 					"name": "mikasa3",
 					"polys": 2875,
 					"verts": 1729
@@ -45,6 +81,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 796,
+							"texid": 8
+						}, 
+						{
+							"polys": 1545,
+							"texid": 9
+						}, 
+						{
+							"polys": 382,
+							"texid": 10
+						}
+					],
 					"name": "mikasa4",
 					"polys": 2723,
 					"verts": 1559

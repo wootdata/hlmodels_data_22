@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 468,
+							"texid": 0
+						}, 
+						{
+							"polys": 58,
+							"texid": 1
+						}, 
+						{
+							"polys": 710,
+							"texid": 2
+						}, 
+						{
+							"polys": 296,
+							"texid": 3
+						}
+					],
 					"name": "vamp",
 					"polys": 1532,
 					"verts": 818

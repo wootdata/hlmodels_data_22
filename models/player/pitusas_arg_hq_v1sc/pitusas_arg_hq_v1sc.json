@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 48,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}
+					],
 					"name": "DM_LegArm",
 					"polys": 120,
 					"verts": 73
@@ -35,6 +45,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1018,
+							"texid": 2
+						}, 
+						{
+							"polys": 348,
+							"texid": 3
+						}
+					],
 					"name": "DM_ShoesHands",
 					"polys": 1366,
 					"verts": 703
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 124,
+							"texid": 4
+						}
+					],
 					"name": "Pitusas",
 					"polys": 124,
 					"verts": 64

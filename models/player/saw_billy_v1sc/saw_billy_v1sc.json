@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 152,
+							"texid": 0
+						}, 
+						{
+							"polys": 240,
+							"texid": 1
+						}, 
+						{
+							"polys": 238,
+							"texid": 2
+						}, 
+						{
+							"polys": 2788,
+							"texid": 3
+						}
+					],
 					"name": "saw2",
 					"polys": 3418,
 					"verts": 1945

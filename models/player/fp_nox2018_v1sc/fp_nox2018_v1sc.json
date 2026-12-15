@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 458,
+							"texid": 0
+						}, 
+						{
+							"polys": 508,
+							"texid": 1
+						}, 
+						{
+							"polys": 463,
+							"texid": 2
+						}, 
+						{
+							"polys": 448,
+							"texid": 3
+						}, 
+						{
+							"polys": 756,
+							"texid": 4
+						}
+					],
 					"name": "Player_Model_Reference",
 					"polys": 2633,
 					"verts": 1349
@@ -35,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 846,
+							"texid": 5
+						}, 
+						{
+							"polys": 144,
+							"texid": 6
+						}
+					],
 					"name": "complementos",
 					"polys": 990,
 					"verts": 442

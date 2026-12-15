@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 294,
+							"texid": 0
+						}, 
+						{
+							"polys": 79,
+							"texid": 1
+						}
+					],
 					"name": "DM_Gina_Head1",
 					"polys": 373,
 					"verts": 190

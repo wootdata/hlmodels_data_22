@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 210,
+							"texid": 0
+						}, 
+						{
+							"polys": 85,
+							"texid": 1
+						}, 
+						{
+							"polys": 148,
+							"texid": 2
+						}, 
+						{
+							"polys": 158,
+							"texid": 3
+						}, 
+						{
+							"polys": 92,
+							"texid": 4
+						}
+					],
 					"name": "hostage",
 					"polys": 693,
 					"verts": 364

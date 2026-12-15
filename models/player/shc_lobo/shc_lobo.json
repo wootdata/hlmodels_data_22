@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 693,
+							"texid": 0
+						}
+					],
 					"name": "../dmatch/lowcount/Lobo/lobo",
 					"polys": 693,
 					"verts": 362

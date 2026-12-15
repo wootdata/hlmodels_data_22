@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 202,
+							"texid": 0
+						}, 
+						{
+							"polys": 642,
+							"texid": 1
+						}, 
+						{
+							"polys": 480,
+							"texid": 2
+						}, 
+						{
+							"polys": 280,
+							"texid": 3
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}, 
+						{
+							"polys": 448,
+							"texid": 6
+						}
+					],
 					"name": "RecreatBetaSoldier",
 					"polys": 2088,
 					"verts": 1005

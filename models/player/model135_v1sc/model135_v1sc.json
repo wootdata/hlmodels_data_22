@@ -25,11 +25,79 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 591,
+							"texid": 0
+						}, 
+						{
+							"polys": 125,
+							"texid": 1
+						}, 
+						{
+							"polys": 160,
+							"texid": 2
+						}, 
+						{
+							"polys": 488,
+							"texid": 3
+						}, 
+						{
+							"polys": 212,
+							"texid": 4
+						}, 
+						{
+							"polys": 324,
+							"texid": 5
+						}, 
+						{
+							"polys": 46,
+							"texid": 6
+						}, 
+						{
+							"polys": 180,
+							"texid": 7
+						}
+					],
 					"name": "DMRGrunt_Template_Biped1",
 					"polys": 2126,
 					"verts": 1111
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 591,
+							"texid": 0
+						}, 
+						{
+							"polys": 125,
+							"texid": 1
+						}, 
+						{
+							"polys": 160,
+							"texid": 2
+						}, 
+						{
+							"polys": 488,
+							"texid": 3
+						}, 
+						{
+							"polys": 212,
+							"texid": 4
+						}, 
+						{
+							"polys": 324,
+							"texid": 5
+						}, 
+						{
+							"polys": 46,
+							"texid": 6
+						}, 
+						{
+							"polys": 180,
+							"texid": 7
+						}
+					],
 					"name": "DMRGrunt_Template_Biped1",
 					"polys": 2126,
 					"verts": 1111

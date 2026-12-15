@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 244,
+							"texid": 0
+						}, 
+						{
+							"polys": 290,
+							"texid": 1
+						}, 
+						{
+							"polys": 94,
+							"texid": 2
+						}, 
+						{
+							"polys": 108,
+							"texid": 3
+						}, 
+						{
+							"polys": 368,
+							"texid": 4
+						}
+					],
 					"name": "pantomime",
 					"polys": 1104,
 					"verts": 565

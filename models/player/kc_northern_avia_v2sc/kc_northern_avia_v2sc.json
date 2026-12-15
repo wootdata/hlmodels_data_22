@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}, 
+						{
+							"polys": 1708,
+							"texid": 1
+						}
+					],
 					"name": "KC_northern_hair1",
 					"polys": 1716,
 					"verts": 958
@@ -30,6 +40,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3556,
+							"texid": 1
+						}
+					],
 					"name": "KC_northern_hair2",
 					"polys": 3556,
 					"verts": 1844
@@ -40,6 +56,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 2
+						}, 
+						{
+							"polys": 2176,
+							"texid": 3
+						}
+					],
 					"name": "KC_northern_head",
 					"polys": 2624,
 					"verts": 1391
@@ -50,6 +76,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3868,
+							"texid": 4
+						}, 
+						{
+							"polys": 512,
+							"texid": 5
+						}
+					],
 					"name": "mainglasses",
 					"polys": 4380,
 					"verts": 1651
@@ -60,6 +96,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 600,
+							"texid": 4
+						}, 
+						{
+							"polys": 360,
+							"texid": 6
+						}
+					],
 					"name": "nosething",
 					"polys": 960,
 					"verts": 431
@@ -70,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1556,
+							"texid": 5
+						}
+					],
 					"name": "lenses",
 					"polys": 1556,
 					"verts": 832
@@ -80,6 +132,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1776,
+							"texid": 7
+						}, 
+						{
+							"polys": 1524,
+							"texid": 0
+						}
+					],
 					"name": "KC_northern_body",
 					"polys": 3300,
 					"verts": 1759
@@ -90,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 824,
+							"texid": 0
+						}
+					],
 					"name": "KC_northern_op",
 					"polys": 824,
 					"verts": 425
@@ -100,6 +168,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1608,
+							"texid": 0
+						}
+					],
 					"name": "KC_northern_dress",
 					"polys": 1608,
 					"verts": 800
@@ -110,6 +184,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2002,
+							"texid": 7
+						}
+					],
 					"name": "KC_northern_leg",
 					"polys": 2002,
 					"verts": 1026
@@ -120,6 +200,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2172,
+							"texid": 7
+						}
+					],
 					"name": "KC_northern_foot",
 					"polys": 2172,
 					"verts": 1147

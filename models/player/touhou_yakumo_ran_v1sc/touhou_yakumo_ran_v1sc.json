@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3462,
+							"texid": 0
+						}
+					],
 					"name": "body1",
 					"polys": 3462,
 					"verts": 1740
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3414,
+							"texid": 0
+						}
+					],
 					"name": "body2",
 					"polys": 3414,
 					"verts": 1742
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3411,
+							"texid": 0
+						}
+					],
 					"name": "body3",
 					"polys": 3411,
 					"verts": 1740
@@ -55,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2913,
+							"texid": 1
+						}, 
+						{
+							"polys": 388,
+							"texid": 2
+						}
+					],
 					"name": "face",
 					"polys": 3301,
 					"verts": 1933
@@ -65,6 +93,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 340,
+							"texid": 3
+						}, 
+						{
+							"polys": 252,
+							"texid": 4
+						}
+					],
 					"name": "head1",
 					"polys": 592,
 					"verts": 339
@@ -75,6 +113,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1402,
+							"texid": 3
+						}
+					],
 					"name": "hair1",
 					"polys": 1402,
 					"verts": 908
@@ -85,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3309,
+							"texid": 3
+						}
+					],
 					"name": "hair2",
 					"polys": 3309,
 					"verts": 1762
@@ -95,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1221,
+							"texid": 3
+						}
+					],
 					"name": "hair3",
 					"polys": 1221,
 					"verts": 940
@@ -105,6 +161,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3724,
+							"texid": 3
+						}
+					],
 					"name": "hair4",
 					"polys": 3724,
 					"verts": 1904
@@ -115,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1870,
+							"texid": 5
+						}
+					],
 					"name": "cab",
 					"polys": 1870,
 					"verts": 1023
@@ -125,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1848,
+							"texid": 6
+						}
+					],
 					"name": "up",
 					"polys": 1848,
 					"verts": 972
@@ -135,6 +209,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1706,
+							"texid": 7
+						}
+					],
 					"name": "down",
 					"polys": 1706,
 					"verts": 853
@@ -145,6 +225,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1980,
+							"texid": 8
+						}
+					],
 					"name": "down1",
 					"polys": 1980,
 					"verts": 1017
@@ -155,6 +241,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2090,
+							"texid": 9
+						}
+					],
 					"name": "d1",
 					"polys": 2090,
 					"verts": 1204
@@ -165,6 +257,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1060,
+							"texid": 6
+						}
+					],
 					"name": "d2",
 					"polys": 1060,
 					"verts": 560
@@ -175,6 +273,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 174,
+							"texid": 10
+						}
+					],
 					"name": "d3",
 					"polys": 174,
 					"verts": 109
@@ -185,6 +289,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1038,
+							"texid": 10
+						}
+					],
 					"name": "d4",
 					"polys": 1038,
 					"verts": 658
@@ -195,6 +305,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 410,
+							"texid": 10
+						}
+					],
 					"name": "d5",
 					"polys": 410,
 					"verts": 262
@@ -205,6 +321,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 618,
+							"texid": 7
+						}, 
+						{
+							"polys": 72,
+							"texid": 11
+						}
+					],
 					"name": "a1",
 					"polys": 690,
 					"verts": 409
@@ -215,6 +341,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 647,
+							"texid": 7
+						}, 
+						{
+							"polys": 72,
+							"texid": 11
+						}
+					],
 					"name": "a2",
 					"polys": 719,
 					"verts": 421

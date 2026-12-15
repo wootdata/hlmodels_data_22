@@ -20,6 +20,56 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 192,
+							"texid": 0
+						}, 
+						{
+							"polys": 96,
+							"texid": 1
+						}, 
+						{
+							"polys": 344,
+							"texid": 2
+						}, 
+						{
+							"polys": 116,
+							"texid": 3
+						}, 
+						{
+							"polys": 88,
+							"texid": 4
+						}, 
+						{
+							"polys": 414,
+							"texid": 5
+						}, 
+						{
+							"polys": 108,
+							"texid": 6
+						}, 
+						{
+							"polys": 166,
+							"texid": 7
+						}, 
+						{
+							"polys": 96,
+							"texid": 8
+						}, 
+						{
+							"polys": 32,
+							"texid": 9
+						}, 
+						{
+							"polys": 139,
+							"texid": 10
+						}, 
+						{
+							"polys": 196,
+							"texid": 11
+						}
+					],
 					"name": "reference",
 					"polys": 1987,
 					"verts": 1051

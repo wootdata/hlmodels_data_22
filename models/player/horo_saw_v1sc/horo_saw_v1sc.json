@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2032,
+							"texid": 0
+						}
+					],
 					"name": "Belts",
 					"polys": 2032,
 					"verts": 1329
@@ -30,6 +36,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 752,
+							"texid": 1
+						}, 
+						{
+							"polys": 540,
+							"texid": 2
+						}, 
+						{
+							"polys": 690,
+							"texid": 3
+						}
+					],
 					"name": "Boots",
 					"polys": 1982,
 					"verts": 1641
@@ -40,6 +60,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1716,
+							"texid": 0
+						}
+					],
 					"name": "Clothers",
 					"polys": 1716,
 					"verts": 1092
@@ -50,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1848,
+							"texid": 4
+						}
+					],
 					"name": "Hair1",
 					"polys": 1848,
 					"verts": 1539
@@ -60,6 +92,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2033,
+							"texid": 4
+						}
+					],
 					"name": "Hair2",
 					"polys": 2033,
 					"verts": 1318
@@ -70,6 +108,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2003,
+							"texid": 4
+						}
+					],
 					"name": "Hair3",
 					"polys": 2003,
 					"verts": 1255
@@ -80,6 +124,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1578,
+							"texid": 4
+						}
+					],
 					"name": "Hair4",
 					"polys": 1578,
 					"verts": 884
@@ -90,6 +140,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1472,
+							"texid": 4
+						}
+					],
 					"name": "Hair5",
 					"polys": 1472,
 					"verts": 862
@@ -100,6 +156,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1980,
+							"texid": 2
+						}
+					],
 					"name": "LArm",
 					"polys": 1980,
 					"verts": 1161
@@ -110,6 +172,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2024,
+							"texid": 2
+						}
+					],
 					"name": "LeftFace",
 					"polys": 2024,
 					"verts": 1196
@@ -120,6 +188,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1896,
+							"texid": 2
+						}
+					],
 					"name": "Legs",
 					"polys": 1896,
 					"verts": 1084
@@ -130,6 +204,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1983,
+							"texid": 2
+						}
+					],
 					"name": "RArm",
 					"polys": 1983,
 					"verts": 1162
@@ -140,6 +220,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2007,
+							"texid": 2
+						}
+					],
 					"name": "RightFace",
 					"polys": 2007,
 					"verts": 1187
@@ -150,6 +236,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1914,
+							"texid": 0
+						}
+					],
 					"name": "Pants",
 					"polys": 1914,
 					"verts": 1331
@@ -160,6 +252,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 5
+						}
+					],
 					"name": "apple",
 					"polys": 138,
 					"verts": 76

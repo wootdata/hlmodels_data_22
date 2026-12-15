@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 426,
+							"texid": 0
+						}
+					],
 					"name": "Nude",
 					"polys": 426,
 					"verts": 225
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 162,
+							"texid": 1
+						}
+					],
 					"name": "NTW_B",
 					"polys": 162,
 					"verts": 129
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 2
+						}, 
+						{
+							"polys": 122,
+							"texid": 3
+						}
+					],
 					"name": "NTW_2a",
 					"polys": 134,
 					"verts": 81
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 626,
+							"texid": 4
+						}
+					],
 					"name": "Gun",
 					"polys": 626,
 					"verts": 354

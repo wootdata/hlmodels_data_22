@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3366,
+							"texid": 0
+						}
+					],
 					"name": "medic_reference_2",
 					"polys": 3366,
 					"verts": 884

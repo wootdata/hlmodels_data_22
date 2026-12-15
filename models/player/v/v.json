@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 821,
+							"texid": 0
+						}, 
+						{
+							"polys": 2382,
+							"texid": 1
+						}, 
+						{
+							"polys": 98,
+							"texid": 2
+						}
+					],
 					"name": "2v",
 					"polys": 3301,
 					"verts": 1807
@@ -35,6 +49,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1053,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 3
+						}, 
+						{
+							"polys": 1496,
+							"texid": 1
+						}, 
+						{
+							"polys": 172,
+							"texid": 2
+						}
+					],
 					"name": "3v",
 					"polys": 2731,
 					"verts": 1497
@@ -45,6 +77,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 69,
+							"texid": 0
+						}, 
+						{
+							"polys": 111,
+							"texid": 3
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 84,
+							"texid": 2
+						}
+					],
 					"name": "4v",
 					"polys": 320,
 					"verts": 229
@@ -55,6 +105,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 823,
+							"texid": 3
+						}, 
+						{
+							"polys": 6,
+							"texid": 2
+						}
+					],
 					"name": "5v",
 					"polys": 829,
 					"verts": 545
@@ -65,6 +125,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1247,
+							"texid": 3
+						}
+					],
 					"name": "6v",
 					"polys": 1247,
 					"verts": 762
@@ -75,6 +141,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 439,
+							"texid": 3
+						}
+					],
 					"name": "7v",
 					"polys": 439,
 					"verts": 267
@@ -85,6 +157,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 858,
+							"texid": 3
+						}
+					],
 					"name": "8v",
 					"polys": 858,
 					"verts": 459
@@ -95,6 +173,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 423,
+							"texid": 0
+						}, 
+						{
+							"polys": 892,
+							"texid": 4
+						}, 
+						{
+							"polys": 350,
+							"texid": 1
+						}, 
+						{
+							"polys": 292,
+							"texid": 2
+						}
+					],
 					"name": "1v",
 					"polys": 1957,
 					"verts": 1022

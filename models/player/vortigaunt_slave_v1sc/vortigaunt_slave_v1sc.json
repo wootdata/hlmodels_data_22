@@ -15,6 +15,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2702,
+							"texid": 0
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_body_main",
 					"polys": 2702,
 					"verts": 1357
@@ -25,11 +31,22 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 383,
+							"texid": 1
+						}, 
+						{
+							"polys": 831,
+							"texid": 2
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_shackles_normal",
 					"polys": 1214,
 					"verts": 489
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
@@ -40,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1478,
+							"texid": 0
+						}, 
+						{
+							"polys": 146,
+							"texid": 3
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_body_head",
 					"polys": 1624,
 					"verts": 818
@@ -50,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2702,
+							"texid": 4
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_add_2",
 					"polys": 2702,
 					"verts": 1357
@@ -60,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1422,
+							"texid": 4
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_add_3",
 					"polys": 1422,
 					"verts": 750
@@ -70,6 +109,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1478,
+							"texid": 5
+						}, 
+						{
+							"polys": 146,
+							"texid": 6
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_emissivemask",
 					"polys": 1624,
 					"verts": 818
@@ -80,6 +129,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 146,
+							"texid": 7
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_eye_chrome",
 					"polys": 146,
 					"verts": 108
@@ -90,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 831,
+							"texid": 8
+						}
+					],
 					"name": "BMS_Vortigaunt_Slave_islave_shackles_black",
 					"polys": 831,
 					"verts": 489

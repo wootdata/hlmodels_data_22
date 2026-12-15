@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2893,
+							"texid": 0
+						}
+					],
 					"name": "Jhon_body1",
 					"polys": 2893,
 					"verts": 1534
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2799,
+							"texid": 0
+						}
+					],
 					"name": "Jhon_body2",
 					"polys": 2799,
 					"verts": 1464
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2380,
+							"texid": 1
+						}
+					],
 					"name": "Jhon_hand1",
 					"polys": 2380,
 					"verts": 1199
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2380,
+							"texid": 1
+						}
+					],
 					"name": "Jhon_hand2",
 					"polys": 2380,
 					"verts": 1199
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2470,
+							"texid": 2
+						}
+					],
 					"name": "jhon_head01",
 					"polys": 2470,
 					"verts": 1306
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1327,
+							"texid": 2
+						}
+					],
 					"name": "jhon_head02",
 					"polys": 1327,
 					"verts": 728
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2249,
+							"texid": 2
+						}
+					],
 					"name": "Jhon_head20",
 					"polys": 2249,
 					"verts": 1192
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1118,
+							"texid": 2
+						}
+					],
 					"name": "Jhon_head21",
 					"polys": 1118,
 					"verts": 620
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1358,
+							"texid": 3
+						}
+					],
 					"name": "Jhon_pants",
 					"polys": 1358,
 					"verts": 681
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1656,
+							"texid": 4
+						}
+					],
 					"name": "Jhon_shoes",
 					"polys": 1656,
 					"verts": 852

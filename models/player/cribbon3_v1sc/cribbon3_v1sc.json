@@ -20,11 +20,39 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1324,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 2072,
+							"texid": 2
+						}
+					],
 					"name": "low_rb_ref",
 					"polys": 3468,
 					"verts": 1851
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1324,
+							"texid": 0
+						}, 
+						{
+							"polys": 72,
+							"texid": 1
+						}, 
+						{
+							"polys": 2072,
+							"texid": 2
+						}
+					],
 					"name": "rb_ref",
 					"polys": 3468,
 					"verts": 1851

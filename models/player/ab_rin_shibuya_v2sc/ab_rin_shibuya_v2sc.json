@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3464,
+							"texid": 0
+						}
+					],
 					"name": "hair 1",
 					"polys": 3464,
 					"verts": 1744
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2212,
+							"texid": 0
+						}
+					],
 					"name": "hair 2",
 					"polys": 2212,
 					"verts": 1135
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2826,
+							"texid": 0
+						}
+					],
 					"name": "hair 3",
 					"polys": 2826,
 					"verts": 1376
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3011,
+							"texid": 1
+						}
+					],
 					"name": "head 1",
 					"polys": 3011,
 					"verts": 1723
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3332,
+							"texid": 1
+						}
+					],
 					"name": "head 2",
 					"polys": 3332,
 					"verts": 1911
@@ -70,6 +100,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 932,
+							"texid": 2
+						}, 
+						{
+							"polys": 1576,
+							"texid": 3
+						}
+					],
 					"name": "eyes",
 					"polys": 2508,
 					"verts": 1663
@@ -80,6 +120,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2166,
+							"texid": 4
+						}
+					],
 					"name": "hands",
 					"polys": 2166,
 					"verts": 1120
@@ -90,6 +136,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2724,
+							"texid": 5
+						}
+					],
 					"name": "ropa 1",
 					"polys": 2724,
 					"verts": 1416
@@ -100,6 +152,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2441,
+							"texid": 5
+						}
+					],
 					"name": "ropa 2",
 					"polys": 2441,
 					"verts": 1270
@@ -110,6 +168,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2992,
+							"texid": 2
+						}
+					],
 					"name": "collar",
 					"polys": 2992,
 					"verts": 1527
@@ -120,6 +184,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2008,
+							"texid": 2
+						}
+					],
 					"name": "feet",
 					"polys": 2008,
 					"verts": 1020
@@ -130,6 +200,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1137,
+							"texid": 4
+						}, 
+						{
+							"polys": 500,
+							"texid": 6
+						}
+					],
 					"name": "pelvis",
 					"polys": 1637,
 					"verts": 900
@@ -140,6 +220,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1770,
+							"texid": 0
+						}
+					],
 					"name": "shoes",
 					"polys": 1770,
 					"verts": 916

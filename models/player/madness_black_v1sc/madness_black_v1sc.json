@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 0
+						}, 
+						{
+							"polys": 240,
+							"texid": 1
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}, 
+						{
+							"polys": 60,
+							"texid": 3
+						}, 
+						{
+							"polys": 60,
+							"texid": 4
+						}
+					],
 					"name": "madness",
 					"polys": 720,
 					"verts": 373

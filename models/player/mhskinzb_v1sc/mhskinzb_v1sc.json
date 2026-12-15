@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1042,
+							"texid": 0
+						}, 
+						{
+							"polys": 322,
+							"texid": 1
+						}
+					],
 					"name": "0SkiB",
 					"polys": 1364,
 					"verts": 687

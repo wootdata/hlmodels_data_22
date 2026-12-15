@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 88,
+							"texid": 0
+						}, 
+						{
+							"polys": 768,
+							"texid": 1
+						}
+					],
 					"name": "../dmatch/lowcount/ThorOfAsgard/ThorOfAsgard",
 					"polys": 856,
 					"verts": 442

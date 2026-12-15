@@ -20,11 +20,99 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 499,
+							"texid": 0
+						}, 
+						{
+							"polys": 432,
+							"texid": 1
+						}, 
+						{
+							"polys": 264,
+							"texid": 2
+						}, 
+						{
+							"polys": 116,
+							"texid": 3
+						}, 
+						{
+							"polys": 170,
+							"texid": 4
+						}, 
+						{
+							"polys": 120,
+							"texid": 5
+						}, 
+						{
+							"polys": 37,
+							"texid": 6
+						}, 
+						{
+							"polys": 197,
+							"texid": 7
+						}, 
+						{
+							"polys": 500,
+							"texid": 8
+						}, 
+						{
+							"polys": 185,
+							"texid": 9
+						}
+					],
 					"name": "c_marine",
 					"polys": 2520,
 					"verts": 1367
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 274,
+							"texid": 8
+						}, 
+						{
+							"polys": 158,
+							"texid": 10
+						}, 
+						{
+							"polys": 499,
+							"texid": 0
+						}, 
+						{
+							"polys": 432,
+							"texid": 1
+						}, 
+						{
+							"polys": 264,
+							"texid": 2
+						}, 
+						{
+							"polys": 116,
+							"texid": 3
+						}, 
+						{
+							"polys": 170,
+							"texid": 4
+						}, 
+						{
+							"polys": 120,
+							"texid": 5
+						}, 
+						{
+							"polys": 37,
+							"texid": 6
+						}, 
+						{
+							"polys": 197,
+							"texid": 7
+						}, 
+						{
+							"polys": 185,
+							"texid": 9
+						}
+					],
 					"name": "c_marine_jetpack",
 					"polys": 2452,
 					"verts": 1333

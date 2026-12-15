@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 10,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}, 
+						{
+							"polys": 62,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}, 
+						{
+							"polys": 70,
+							"texid": 4
+						}, 
+						{
+							"polys": 65,
+							"texid": 5
+						}, 
+						{
+							"polys": 397,
+							"texid": 6
+						}
+					],
 					"name": "ken_ref",
 					"polys": 628,
 					"verts": 327

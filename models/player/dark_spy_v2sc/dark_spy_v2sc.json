@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 464,
+							"texid": 0
+						}
+					],
 					"name": "spy_Template_Biped1",
 					"polys": 464,
 					"verts": 238

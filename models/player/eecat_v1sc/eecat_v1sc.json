@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 8,
+							"texid": 0
+						}
+					],
 					"name": "eecat",
 					"polys": 8,
 					"verts": 16

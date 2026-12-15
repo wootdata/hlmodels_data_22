@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 104,
+							"texid": 0
+						}, 
+						{
+							"polys": 20,
+							"texid": 1
+						}, 
+						{
+							"polys": 302,
+							"texid": 2
+						}, 
+						{
+							"polys": 119,
+							"texid": 3
+						}, 
+						{
+							"polys": 169,
+							"texid": 4
+						}, 
+						{
+							"polys": 80,
+							"texid": 5
+						}, 
+						{
+							"polys": 414,
+							"texid": 6
+						}
+					],
 					"name": "guard_body_rigged",
 					"polys": 1208,
 					"verts": 627
@@ -30,6 +60,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 40,
+							"texid": 7
+						}, 
+						{
+							"polys": 467,
+							"texid": 8
+						}, 
+						{
+							"polys": 1146,
+							"texid": 9
+						}, 
+						{
+							"polys": 216,
+							"texid": 10
+						}, 
+						{
+							"polys": 11,
+							"texid": 11
+						}, 
+						{
+							"polys": 1052,
+							"texid": 12
+						}, 
+						{
+							"polys": 1008,
+							"texid": 13
+						}, 
+						{
+							"polys": 11,
+							"texid": 14
+						}
+					],
 					"name": "barney_head_reference",
 					"polys": 3951,
 					"verts": 2024
@@ -40,6 +104,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 500,
+							"texid": 15
+						}, 
+						{
+							"polys": 194,
+							"texid": 16
+						}, 
+						{
+							"polys": 26,
+							"texid": 17
+						}, 
+						{
+							"polys": 44,
+							"texid": 18
+						}, 
+						{
+							"polys": 132,
+							"texid": 19
+						}, 
+						{
+							"polys": 32,
+							"texid": 20
+						}, 
+						{
+							"polys": 320,
+							"texid": 21
+						}, 
+						{
+							"polys": 32,
+							"texid": 22
+						}, 
+						{
+							"polys": 2,
+							"texid": 23
+						}
+					],
 					"name": "guard_walkietalkie",
 					"polys": 1282,
 					"verts": 747
@@ -50,6 +152,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 500,
+							"texid": 15
+						}, 
+						{
+							"polys": 194,
+							"texid": 16
+						}, 
+						{
+							"polys": 26,
+							"texid": 17
+						}, 
+						{
+							"polys": 44,
+							"texid": 18
+						}, 
+						{
+							"polys": 132,
+							"texid": 19
+						}, 
+						{
+							"polys": 32,
+							"texid": 20
+						}, 
+						{
+							"polys": 320,
+							"texid": 21
+						}, 
+						{
+							"polys": 32,
+							"texid": 22
+						}, 
+						{
+							"polys": 2,
+							"texid": 23
+						}
+					],
 					"name": "guard_walkietalkie",
 					"polys": 1282,
 					"verts": 747
@@ -60,6 +200,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 120,
+							"texid": 24
+						}, 
+						{
+							"polys": 10,
+							"texid": 25
+						}, 
+						{
+							"polys": 10,
+							"texid": 26
+						}
+					],
 					"name": "guard_flashlight",
 					"polys": 140,
 					"verts": 72
@@ -70,6 +224,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 90,
+							"texid": 27
+						}, 
+						{
+							"polys": 100,
+							"texid": 28
+						}, 
+						{
+							"polys": 82,
+							"texid": 29
+						}, 
+						{
+							"polys": 20,
+							"texid": 30
+						}, 
+						{
+							"polys": 29,
+							"texid": 31
+						}, 
+						{
+							"polys": 23,
+							"texid": 32
+						}
+					],
 					"name": "guard_helmet",
 					"polys": 344,
 					"verts": 174
@@ -80,6 +260,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 33
+						}, 
+						{
+							"polys": 60,
+							"texid": 34
+						}, 
+						{
+							"polys": 38,
+							"texid": 35
+						}, 
+						{
+							"polys": 10,
+							"texid": 36
+						}, 
+						{
+							"polys": 68,
+							"texid": 37
+						}, 
+						{
+							"polys": 63,
+							"texid": 38
+						}, 
+						{
+							"polys": 13,
+							"texid": 39
+						}
+					],
 					"name": "guard_holster_empty",
 					"polys": 364,
 					"verts": 205
@@ -90,6 +300,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 201,
+							"texid": 40
+						}, 
+						{
+							"polys": 112,
+							"texid": 41
+						}
+					],
 					"name": "guard_helmet_chrome",
 					"polys": 313,
 					"verts": 174
@@ -100,6 +320,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2,
+							"texid": 42
+						}
+					],
 					"name": "guard_radio_glow",
 					"polys": 2,
 					"verts": 4

@@ -25,6 +25,184 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 0
+						}, 
+						{
+							"polys": 12,
+							"texid": 1
+						}, 
+						{
+							"polys": 76,
+							"texid": 2
+						}, 
+						{
+							"polys": 27,
+							"texid": 3
+						}, 
+						{
+							"polys": 82,
+							"texid": 4
+						}, 
+						{
+							"polys": 12,
+							"texid": 5
+						}, 
+						{
+							"polys": 86,
+							"texid": 6
+						}, 
+						{
+							"polys": 64,
+							"texid": 7
+						}, 
+						{
+							"polys": 6,
+							"texid": 8
+						}, 
+						{
+							"polys": 116,
+							"texid": 9
+						}, 
+						{
+							"polys": 42,
+							"texid": 10
+						}, 
+						{
+							"polys": 24,
+							"texid": 11
+						}, 
+						{
+							"polys": 45,
+							"texid": 12
+						}, 
+						{
+							"polys": 22,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 14
+						}, 
+						{
+							"polys": 13,
+							"texid": 15
+						}, 
+						{
+							"polys": 44,
+							"texid": 16
+						}, 
+						{
+							"polys": 12,
+							"texid": 17
+						}, 
+						{
+							"polys": 8,
+							"texid": 18
+						}, 
+						{
+							"polys": 8,
+							"texid": 19
+						}, 
+						{
+							"polys": 8,
+							"texid": 20
+						}, 
+						{
+							"polys": 8,
+							"texid": 21
+						}, 
+						{
+							"polys": 27,
+							"texid": 22
+						}, 
+						{
+							"polys": 14,
+							"texid": 23
+						}, 
+						{
+							"polys": 8,
+							"texid": 24
+						}, 
+						{
+							"polys": 72,
+							"texid": 25
+						}, 
+						{
+							"polys": 276,
+							"texid": 26
+						}, 
+						{
+							"polys": 48,
+							"texid": 27
+						}, 
+						{
+							"polys": 72,
+							"texid": 28
+						}, 
+						{
+							"polys": 12,
+							"texid": 29
+						}, 
+						{
+							"polys": 12,
+							"texid": 30
+						}, 
+						{
+							"polys": 72,
+							"texid": 31
+						}, 
+						{
+							"polys": 120,
+							"texid": 32
+						}, 
+						{
+							"polys": 12,
+							"texid": 33
+						}, 
+						{
+							"polys": 18,
+							"texid": 34
+						}, 
+						{
+							"polys": 140,
+							"texid": 35
+						}, 
+						{
+							"polys": 240,
+							"texid": 36
+						}, 
+						{
+							"polys": 57,
+							"texid": 37
+						}, 
+						{
+							"polys": 252,
+							"texid": 38
+						}, 
+						{
+							"polys": 80,
+							"texid": 39
+						}, 
+						{
+							"polys": 72,
+							"texid": 40
+						}, 
+						{
+							"polys": 144,
+							"texid": 41
+						}, 
+						{
+							"polys": 48,
+							"texid": 42
+						}, 
+						{
+							"polys": 48,
+							"texid": 43
+						}
+					],
 					"name": "player_template_biped(No_Head)1",
 					"polys": 2639,
 					"verts": 1528

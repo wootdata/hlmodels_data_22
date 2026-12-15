@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 230,
+							"texid": 0
+						}, 
+						{
+							"polys": 320,
+							"texid": 1
+						}, 
+						{
+							"polys": 180,
+							"texid": 2
+						}, 
+						{
+							"polys": 1218,
+							"texid": 3
+						}, 
+						{
+							"polys": 192,
+							"texid": 4
+						}, 
+						{
+							"polys": 472,
+							"texid": 5
+						}, 
+						{
+							"polys": 58,
+							"texid": 6
+						}, 
+						{
+							"polys": 36,
+							"texid": 7
+						}, 
+						{
+							"polys": 102,
+							"texid": 8
+						}, 
+						{
+							"polys": 96,
+							"texid": 9
+						}
+					],
 					"name": "lower1",
 					"polys": 2904,
 					"verts": 1090
@@ -35,6 +77,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2616,
+							"texid": 10
+						}, 
+						{
+							"polys": 156,
+							"texid": 11
+						}, 
+						{
+							"polys": 426,
+							"texid": 12
+						}, 
+						{
+							"polys": 180,
+							"texid": 13
+						}, 
+						{
+							"polys": 157,
+							"texid": 14
+						}, 
+						{
+							"polys": 38,
+							"texid": 15
+						}, 
+						{
+							"polys": 130,
+							"texid": 16
+						}, 
+						{
+							"polys": 40,
+							"texid": 17
+						}, 
+						{
+							"polys": 593,
+							"texid": 18
+						}
+					],
 					"name": "atah",
 					"polys": 4336,
 					"verts": 1884
@@ -45,6 +125,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 411,
+							"texid": 19
+						}, 
+						{
+							"polys": 63,
+							"texid": 20
+						}, 
+						{
+							"polys": 289,
+							"texid": 21
+						}
+					],
 					"name": "face5",
 					"polys": 763,
 					"verts": 414
@@ -55,6 +149,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 22
+						}, 
+						{
+							"polys": 290,
+							"texid": 23
+						}, 
+						{
+							"polys": 239,
+							"texid": 24
+						}, 
+						{
+							"polys": 254,
+							"texid": 25
+						}, 
+						{
+							"polys": 658,
+							"texid": 26
+						}
+					],
 					"name": "shots",
 					"polys": 1617,
 					"verts": 879

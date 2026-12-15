@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 303,
+							"texid": 0
+						}, 
+						{
+							"polys": 452,
+							"texid": 1
+						}, 
+						{
+							"polys": 186,
+							"texid": 2
+						}
+					],
 					"name": "kawada",
 					"polys": 941,
 					"verts": 489

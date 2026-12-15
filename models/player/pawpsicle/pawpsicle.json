@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 0
+						}
+					],
 					"name": "pawpsicle_body",
 					"polys": 284,
 					"verts": 145
@@ -30,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2156,
+							"texid": 1
+						}
+					],
 					"name": "pawpsicle_head",
 					"polys": 2156,
 					"verts": 1220
@@ -40,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2156,
+							"texid": 1
+						}
+					],
 					"name": "pawpsicle_left_hand",
 					"polys": 2156,
 					"verts": 1220
@@ -50,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2156,
+							"texid": 1
+						}
+					],
 					"name": "pawpsicle_right_hand",
 					"polys": 2156,
 					"verts": 1220
@@ -60,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2156,
+							"texid": 1
+						}
+					],
 					"name": "pawpsicle_left_foot",
 					"polys": 2156,
 					"verts": 1220
@@ -70,6 +100,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2156,
+							"texid": 1
+						}
+					],
 					"name": "pawpsicle_right_foot",
 					"polys": 2156,
 					"verts": 1220

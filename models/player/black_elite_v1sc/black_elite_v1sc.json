@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3645,
+							"texid": 0
+						}, 
+						{
+							"polys": 16,
+							"texid": 1
+						}, 
+						{
+							"polys": 187,
+							"texid": 2
+						}, 
+						{
+							"polys": 3,
+							"texid": 3
+						}, 
+						{
+							"polys": 2,
+							"texid": 4
+						}, 
+						{
+							"polys": 2,
+							"texid": 5
+						}, 
+						{
+							"polys": 2,
+							"texid": 6
+						}
+					],
 					"name": "Conbine_elite",
 					"polys": 3857,
 					"verts": 1959

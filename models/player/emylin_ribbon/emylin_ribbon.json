@@ -20,11 +20,23 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2184,
+							"texid": 0
+						}
+					],
 					"name": "highcount/ribbon/low_rb_ref",
 					"polys": 2184,
 					"verts": 1184
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 3449,
+							"texid": 0
+						}
+					],
 					"name": "highcount/ribbon/rb_ref",
 					"polys": 3449,
 					"verts": 1826

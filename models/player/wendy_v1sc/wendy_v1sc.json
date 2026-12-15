@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 50,
+							"texid": 0
+						}, 
+						{
+							"polys": 388,
+							"texid": 1
+						}, 
+						{
+							"polys": 66,
+							"texid": 2
+						}, 
+						{
+							"polys": 44,
+							"texid": 3
+						}
+					],
 					"name": "wendyBody_mod",
 					"polys": 548,
 					"verts": 290
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 448,
+							"texid": 0
+						}
+					],
 					"name": "arms",
 					"polys": 448,
 					"verts": 226
@@ -45,6 +69,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 125,
+							"texid": 4
+						}, 
+						{
+							"polys": 1189,
+							"texid": 5
+						}, 
+						{
+							"polys": 211,
+							"texid": 6
+						}, 
+						{
+							"polys": 126,
+							"texid": 7
+						}, 
+						{
+							"polys": 1115,
+							"texid": 8
+						}
+					],
 					"name": "wendyHead_mod",
 					"polys": 2766,
 					"verts": 1545

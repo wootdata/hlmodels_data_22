@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2290,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 2290,
 					"verts": 1272
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1300,
+							"texid": 1
+						}
+					],
 					"name": "skirt",
 					"polys": 1300,
 					"verts": 756
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 500,
+							"texid": 1
+						}
+					],
 					"name": "skirtF",
 					"polys": 500,
 					"verts": 300
@@ -55,6 +73,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 64,
+							"texid": 2
+						}, 
+						{
+							"polys": 204,
+							"texid": 3
+						}, 
+						{
+							"polys": 998,
+							"texid": 4
+						}
+					],
 					"name": "eye",
 					"polys": 1266,
 					"verts": 838
@@ -65,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2485,
+							"texid": 4
+						}, 
+						{
+							"polys": 192,
+							"texid": 3
+						}
+					],
 					"name": "head",
 					"polys": 2677,
 					"verts": 1173
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2177,
+							"texid": 5
+						}
+					],
 					"name": "hairP1",
 					"polys": 2177,
 					"verts": 1403
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2712,
+							"texid": 5
+						}
+					],
 					"name": "hairP2",
 					"polys": 2712,
 					"verts": 1378
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2384,
+							"texid": 5
+						}
+					],
 					"name": "hairP3",
 					"polys": 2384,
 					"verts": 1489
@@ -105,6 +165,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3042,
+							"texid": 6
+						}
+					],
 					"name": "shirt",
 					"polys": 3042,
 					"verts": 1664
@@ -115,6 +181,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3042,
+							"texid": 6
+						}
+					],
 					"name": "shirtF",
 					"polys": 3042,
 					"verts": 1664
@@ -125,6 +197,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2531,
+							"texid": 7
+						}
+					],
 					"name": "thigh",
 					"polys": 2531,
 					"verts": 1371
@@ -135,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3156,
+							"texid": 7
+						}
+					],
 					"name": "hands",
 					"polys": 3156,
 					"verts": 1598

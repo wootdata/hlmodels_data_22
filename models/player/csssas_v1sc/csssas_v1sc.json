@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 822,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 4,
+							"texid": 2
+						}, 
+						{
+							"polys": 316,
+							"texid": 3
+						}
+					],
 					"name": "reference\\csssas\\css_ct_sas_legs_reference",
 					"polys": 1198,
 					"verts": 614
@@ -35,6 +53,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1559,
+							"texid": 1
+						}, 
+						{
+							"polys": 611,
+							"texid": 2
+						}, 
+						{
+							"polys": 96,
+							"texid": 3
+						}
+					],
 					"name": "reference\\csssas\\css_ct_sas_body_reference",
 					"polys": 2266,
 					"verts": 1166
@@ -45,6 +77,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1420,
+							"texid": 3
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}, 
+						{
+							"polys": 100,
+							"texid": 1
+						}, 
+						{
+							"polys": 46,
+							"texid": 2
+						}
+					],
 					"name": "reference\\csssas\\css_ct_sas_head_reference",
 					"polys": 1586,
 					"verts": 809

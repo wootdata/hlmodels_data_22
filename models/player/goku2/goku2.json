@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 886,
+							"texid": 0
+						}, 
+						{
+							"polys": 386,
+							"texid": 1
+						}
+					],
 					"name": "goku",
 					"polys": 1272,
 					"verts": 643
